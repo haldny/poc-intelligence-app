@@ -1,0 +1,72 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Create a task in ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crie uma tarefa no ${applicationName}"
+          }
+        }
+      }
+    },
+    "Add a task to ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adicione uma tarefa no ${applicationName}"
+          }
+        }
+      }
+    },
+    "List my tasks in ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste minhas tarefas no ${applicationName}"
+          }
+        }
+      }
+    },
+    "Complete a task in ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Complete uma tarefa no ${applicationName}"
+          }
+        }
+      }
+    },
+    "Delete a task in ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exclua uma tarefa no ${applicationName}"
+          }
+        }
+      }
+    },
+    "Search my tasks in ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busque minhas tarefas no ${applicationName}"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
