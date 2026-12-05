@@ -20,7 +20,7 @@ jb-ui = "1.11.1"
 
 room = "2.8.4"
 sqlite = "2.5.0"
-appfunctions = "1.0.0-alpha10"
+appfunctions = "1.0.0"
 
 koin = "4.1.1"
 koinAnnotations = "2.3.1"

@@ -1,9 +1,11 @@
 package com.poc.taskmanager.appfunctions
 
 import androidx.appfunctions.AppFunction
+import androidx.appfunctions.AppFunctionDeclaration
 import androidx.appfunctions.AppFunctionSerializable
 import androidx.appfunctions.AppFunctionService
 import androidx.appfunctions.AppFunctionServiceEntryPoint
+import androidx.appfunctions.ExperimentalAppFunctionsApi
 import com.poc.taskmanager.capability.CompleteTaskCapability
 import com.poc.taskmanager.capability.CreateTaskCapability
 import com.poc.taskmanager.capability.DeleteTaskCapability
@@ -43,24 +45,24 @@ abstract class TaskFunctions : AppFunctionService(), KoinComponent {
     private val deleteTask by inject<DeleteTaskCapability>()
     private val searchTasks by inject<SearchTasksCapability>()
 
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     suspend fun createTask(title: String): TaskDto =
         createTask.execute(title).toDto()
 
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     suspend fun listTasks(): TaskListDto =
         TaskListDto(listTasks.execute().map { it.toDto() })
 
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     suspend fun completeTask(taskId: String): TaskDto =
         completeTask.execute(taskId).toDto()
 
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     suspend fun deleteTask(taskId: String) {
         deleteTask.execute(taskId)
     }
 
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     suspend fun searchTasks(query: String): TaskListDto =
         TaskListDto(searchTasks.execute(query).map { it.toDto() })
 }
